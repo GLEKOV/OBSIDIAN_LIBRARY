@@ -1,0 +1,158 @@
+{
+  "main": {
+    "id": "49acf64fca7f491d",
+    "type": "split",
+    "children": [
+      {
+        "id": "04c97e0740b5a446",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd982a8123086223",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3D/Blender/Blender Приемы tips and tricks.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6c5fa578f3e94f89",
+    "type": "split",
+    "children": [
+      {
+        "id": "f3f63b18a7ed0c3c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abed6df1afe90097",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "f60f66a49146f303",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "bef8843f67359bda",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5cb34b7f1258a3b0",
+    "type": "split",
+    "children": [
+      {
+        "id": "8072420b6ac998f3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8ad2f0f31cea15ac",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "3D/Blender/Blender Приемы tips and tricks.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "db3655f6026d27a8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "3D/Blender/Blender Приемы tips and tricks.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "6c5c255ad96c800e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "2c11b934fcfad619",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "3D/Blender/Blender Приемы tips and tricks.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "cd982a8123086223",
+  "lastOpenFiles": [
+    "3D/Blender/Blender shortcuts.md",
+    "3D/Blender/Blender Приемы tips and tricks.md",
+    "3D/Blender",
+    "Untitled",
+    "3D",
+    "Welcome.md"
+  ]
+}
