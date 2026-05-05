@@ -13,13 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3D/Blender/Blender Приемы tips and tricks.md",
+                "file": "3D/Avatar creation/Перенос весов арматуры на объект одежды.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "1559bfc526885bb8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Useful tips and tricks/VRChat виртуальная камера в OBS.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3D/Blender/Blender Приемы tips and tricks.md",
+                "file": "Useful tips and tricks/VRChat виртуальная камера в OBS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "3D/Blender/Blender Приемы tips and tricks.md",
+                "file": "Useful tips and tricks/VRChat виртуальная камера в OBS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3D/Blender/Blender Приемы tips and tricks.md"
+                "file": "Useful tips and tricks/VRChat виртуальная камера в OBS.md"
               }
             }
           }
@@ -146,12 +159,31 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "cd982a8123086223",
+  "active": "1559bfc526885bb8",
   "lastOpenFiles": [
+    "Notes/windrose.md",
+    "Useful tips and tricks/VRChat виртуальная камера в OBS.md",
+    "Useful tips and tricks",
+    "3D/Avatar creation/Перенос весов арматуры на объект одежды.md",
+    "Pasted image 20260501110912.png",
+    "3D/Blender/Blender Приемы.md",
+    "3D/Avatar creation",
+    "Pasted image 20260501084909.png",
+    "3D/Blender/Blender loop tools.md",
     "3D/Blender/Blender shortcuts.md",
-    "3D/Blender/Blender Приемы tips and tricks.md",
+    "3D/Blender/Topology tricks.md",
+    "Pasted image 20260501072557.png",
+    "Pasted image 20260501072551.png",
+    "3D/Blender/3d modelling bases.md",
+    "Pasted image 20260428120458.png",
+    "Pasted image 20260428120435.png",
+    "Pasted image 20260428120303.png",
+    "Pasted image 20260428090158.png",
+    "Pasted image 20260428090043.png",
+    "Pasted image 20260428090033.png",
+    "3D/Blender/Blender tips and tricks.md",
     "3D/Blender",
-    "Untitled",
+    "Notes",
     "3D",
     "Welcome.md"
   ]

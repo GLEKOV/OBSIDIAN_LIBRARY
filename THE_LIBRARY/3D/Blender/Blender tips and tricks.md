@@ -64,7 +64,7 @@ Shift+select all items and THEN тот на который добавили data
 ---
 blender image on a plane to trace geometry
 ```
-Альтернатива - Shift+a  - image - reference - in object mode
+Альтернатива -obj mode Shift  + A  - image - reference - in object mode
 
 
 плоскость
@@ -94,33 +94,47 @@ color --> base color
 Если перенести в курсор - Shift S   Selection to cursor
 ```
 ---
+smoothe the grid
+```
+the curve operation (from the pre-packaged loop tools addon) can do this as well. select every vertex EXCEPT the ones that need to be smoothed and use the curve loop tool. it will interpolate the unselected vertices from the selected ones
+
+
+выбрать точку с одной стороны - shift клик с другой - ПКМ - loop tools - Gstretch
+
+
+Smooth vertices
+
+Edit mode - Vertex menu on top - Smoothe vertices - ПКМ - изменить шорткат на  D x
+
+Выбрать точки - S(cale) - выбрать ось и нажать 0 
+OR - ctrl shift tab - выбрать к чему магнититься - snap to vertex например
+ctrl + click?  on nearest vertecy while axis is locked???? - соседняя точка должна подняться на уровень предыдущей
 
 ```
 
 ```
-
+!!! в режиме скульптинга Выбрать инструмент Smooth - и в опции deformation - выбрать surface 
+```
+---
+grid fill
+```
+есть паттерн - например сфера - и часть зашакалена - берем в edit mode выбираем зашакаленную часть - Ctrl + F - grid fill
+```
+---
+J on selected vertices instead of cut tool  ??
 ```
 
 ```
 ---
-
+Перемещение Edge внутри полигона
 ```
-
-```
----
-
-```
-
+выбрать edge - ПКМ - Rotate Edge CW - и повторяем - Shift + R пока полюс не йдет на место плоскости например
 ```
 ---
-
+Выделение
 ```
-
-```
----
-
-```
-
+Alt + LMB - select edge loop
+Shift + Alt + LMB - select egde ring loop
 ```
 ---
 
