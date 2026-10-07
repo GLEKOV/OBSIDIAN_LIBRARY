@@ -19,3 +19,11 @@ Subdivide cube with 2 loops - and add smoothness 1 so it becomes "sphere" withou
 
 
 
+
+
+# Selection - separation
+
+P - Selection - Отделить выделение в отдельный мэш
+
+ JOIN - object mode - select meshes - CTRL J
+ 
